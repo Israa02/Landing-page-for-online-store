@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Store Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white" id="home">
+
+  <!-- HEADER -->
+  <header class="relative bg-white shadow">
+    <p class="flex h-10 items-center justify-center bg-indigo-600 px-4 text-sm font-medium text-white sm:px-6 lg:px-8">
+      Get free delivery on orders over 190 TD
+    </p>
+
+    <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="border-b border-gray-200">
+        <div class="flex h-16 items-center justify-between">
+
+          <!-- Logo -->
+          <div class="flex items-center">
+            <a href="#">
+              <img src="logo.png" alt="Logo" class="h-20 w-auto" />
+            </a>
+          </div>
+
+          <!-- Desktop menu -->
+          <div class="hidden lg:flex lg:space-x-8">
+            <a href="#home" class="text-sm font-medium text-gray-700 hover:text-gray-900">Store</a>
+            <a href="#womensection" class="text-sm font-medium text-gray-700 hover:text-gray-900">Women</a>
+            <a href="#mensection" class="text-sm font-medium text-gray-700 hover:text-gray-900">Men</a>
+            <a href="#" class="text-sm font-medium text-gray-700 hover:text-gray-900">Kids</a>
+            <a href="#about" class="text-sm font-medium text-gray-700 hover:text-gray-900">About us</a>
+          </div>
+
+          <!-- Right section -->
+          <div class="flex items-center space-x-4">
+            <!-- Search -->
+            <a href="#" class="text-gray-400 hover:text-gray-500">
+              <span class="sr-only">Search</span>
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"/>
+              </svg>
+            </a>
+
+            <!-- Cart -->
+            <a href="#" class="flex items-center text-gray-700 hover:text-gray-900">
+              <svg class="w-6 h-6 text-gray-400 group-hover:text-gray-500" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 
+                     1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 
+                     0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 
+                     5.513 7.5h12.974c.576 0 1.059.435 
+                     1.119 1.007Z" />
+              </svg>
+              <span class="ml-2 text-sm font-medium">0</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO section form Tailwind -->
+  <section id="herosection">
+    <div class="relative isolate overflow-hidden bg-gray-900 py-24 sm:py-32">
+      <img src="black-friday-sale-tag-jeans.jpg" alt="" class="absolute inset-0 -z-10 size-full object-cover object-right md:object-center" />
+     <div aria-hidden="true" class="hidden sm:absolute sm:-top-10 sm:right-1/2 sm:-z-10 sm:mr-10 sm:block sm:transform-gpu sm:blur-3xl">
+        <div style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)" class="aspect-1097/845 w-274.25 bg-linear-to-tr from-[#ff4694] to-[#776fff] opacity-20"></div>
+     </div>
+        <div aria-hidden="true" class="absolute -top-52 left-1/2 -z-10 -translate-x-1/2 transform-gpu blur-3xl sm:-top-112 sm:ml-16 sm:translate-x-0">
+         <div style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)" class="aspect-1097/845 w-274.25 bg-linear-to-tr from-[#ff4694] to-[#776fff] opacity-20"></div>
+        </div>
+     <div class="max-w-7xl mx-auto px-4 text-lg">
+      <h1 class="text-5xl font-semibold tracking-tight sm:text-7xl">
+        Welcome to Our Store
+      </h1>
+      <p class="mt-4 text-lg">
+        Discover the best products for men & women.
+      </p>
+      <div class="mt-6 space-x-4">
+        <a href="#" class="px-6 py-3 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700">
+          Shop Women
+        </a>
+        <a href="#" class="px-6 py-3 bg-gray-100 text-gray-900 rounded-lg shadow hover:bg-gray-200">
+          Shop Men
+        </a>
+      </div>
+    </div>
+
+   </div>
+ </div>
+  </section>
+
+<!-- Product section : 2 sections-->
+ <section class="Product_section">
+    <!-- Product section : Women -->
+<div class="bg-white" id="womensection">
+  <div class="mx-auto max-w-2xl px-4 pt-5 pb-10 sm:px-6 sm:py-24 lg:max-w-7xl lg:px-8">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900">Women section</h2>
+
+    <div class="mt-6 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-4 xl:gap-x-8">
+      
+      <!-- Product 1 -->
+      <div class="group relative">
+        <img src="c1.webp" alt="NastyGal Denim Asymmetric Top" class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-80" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-gray-700">
+              <a href="#"><span aria-hidden="true" class="absolute inset-0"></span>NastyGal</a>
+            </h3>
+            <p class="mt-1 text-sm text-gray-500">Denim Asymmetric Top</p>
+          </div>
+          <p class="text-sm font-medium text-gray-900">80 TD</p>
+        </div>
+                <div class="mt-6 space-x-4">
+        <a href="#" class="px-6 py-3 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700"> Shop now </a>
+      </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="group relative">
+        <img src="c2.webp" alt="NastyGal Satin Ribbon Lace Trim Maxi Slip Dress" class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-80" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-gray-700">
+              <a href="#"><span aria-hidden="true" class="absolute inset-0"></span>NastyGal</a>
+            </h3>
+            <p class="mt-1 text-sm text-gray-500">Satin Ribbon Lace Dress</p>
+          </div>
+          <p class="text-sm font-medium text-gray-900">99 TD</p>
+        </div>
+                <div class="mt-6 space-x-4">
+        <a href="#" class="px-6 py-3 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700"> Shop now </a>
+      </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="group relative">
+        <img src="c3.webp" alt="Adidas Pink/Navy Breaknet Sleek Trainers" class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-80" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-gray-700">
+              <a href="#"><span aria-hidden="true" class="absolute inset-0"></span>Adidas</a>
+            </h3>
+            <p class="mt-1 text-sm text-gray-500">Pink/Navy Breaknet Sleek Trainers</p>
+          </div>
+          <p class="text-sm font-medium text-gray-900">250 TD</p>
+        </div>
+                <div class="mt-6 space-x-4">
+        <a href="#" class="px-6 py-3 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700"> Shop now </a>
+      </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="group relative">
+        <img src="c4.webp" alt="Next Pink Satin Midi Skirt" class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-80" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-gray-700">
+              <a href="#"><span aria-hidden="true" class="absolute inset-0"></span>Next</a>
+            </h3>
+            <p class="mt-1 text-sm text-gray-500">Pink Satin Midi Skirt</p>
+          </div>
+          <p class="text-sm font-medium text-gray-900">85 TD</p>
+        </div>
+                <div class="mt-6 space-x-4">
+        <a href="#" class="px-6 py-3 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700"> Shop now </a>
+      </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Product section : Men -->
+<div class="bg-white" id="mensection">
+  <div class="mx-auto max-w-2xl px-4 pt-0 pb-16 sm:px-6 sm:pb-24 lg:max-w-7xl lg:px-8">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900">Men section</h2>
+
+    <div class="mt-6 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-4 xl:gap-x-8">
+      
+      <!-- Product 1 -->
+      <div class="group relative">
+        <img src="m1.webp" alt="Calvin Klein Standard Straight Fit Jeans" class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-80" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-gray-700">
+              <a href="#"><span aria-hidden="true" class="absolute inset-0"></span>Calvin Klein</a>
+            </h3>
+            <p class="mt-1 text-sm text-gray-500">Standard Straight Fit Jeans</p>
+          </div>
+          <p class="text-sm font-medium text-gray-900">285 TD</p>
+        </div>
+                <div class="mt-6 space-x-4">
+        <a href="#" class="px-6 py-3 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700"> Shop now </a>
+      </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="group relative">
+        <img src="m2.webp" alt="Calvin Klein Stretch Twill Track Jacket" class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-80" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-gray-700">
+              <a href="#"><span aria-hidden="true" class="absolute inset-0"></span>Calvin Klein</a>
+            </h3>
+            <p class="mt-1 text-sm text-gray-500">Stretch Twill Track Jacket</p>
+          </div>
+          <p class="text-sm font-medium text-gray-900">399 TD</p>
+        </div>
+                <div class="mt-6 space-x-4">
+        <a href="#" class="px-6 py-3 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700"> Shop now </a>
+      </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="group relative">
+        <img src="m3.webp" alt="Calvin Klein Embroidered Monogram Logo Baseball Cap" class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-80" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-gray-700">
+              <a href="#"><span aria-hidden="true" class="absolute inset-0"></span>Calvin Klein</a>
+            </h3>
+            <p class="mt-1 text-sm text-gray-500">Embroidered Monogram Logo Cap</p>
+          </div>
+          <p class="text-sm font-medium text-gray-900">190 TD</p>
+        </div>
+                <div class="mt-6 space-x-4">
+        <a href="#" class="px-6 py-3 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700"> Shop now </a>
+      </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="group relative">
+        <img src="m4.webp" alt="Next Black Hokusai Relaxed Fit Artist License T-Shirt" class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-80" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-gray-700">
+              <a href="#"><span aria-hidden="true" class="absolute inset-0"></span>Next</a>
+            </h3>
+            <p class="mt-1 text-sm text-gray-500">Black Hokusai Relaxed Fit T-Shirt</p>
+          </div>
+          <p class="text-sm font-medium text-gray-900">75 TD</p>
+        </div>
+        <div class="mt-6 space-x-4">
+        <a href="#" class="px-6 py-3 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700"> Shop now </a>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+<!--About us section -->
+<section class="bg-gray-50 pb-16 pt-1" id="about">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-3xl font-bold text-gray-900">About Us</h2>
+    <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
+      At <span class="font-semibold"> our online store</span>, we believe fashion is more than clothing — it’s a statement of who you are.  
+      Since our founding, we’ve been dedicated to bringing our community high-quality, stylish, and affordable products 
+      that inspire confidence and creativity.
+    </p>
+    <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
+      Our mission is simple: to make fashion accessible, sustainable, and enjoyable for everyone.  
+      Whether you’re discovering new trends or perfecting your personal style, we’re here to help you shine.
+    </p>
+  </div>
+</section>
+
+<!--Newsletter section-->
+<div class="relative isolate overflow-hidden bg-gray-900 py-5 sm:py-16 lg:py-32">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="mx-auto grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-2">
+      <div class="max-w-xl lg:max-w-lg">
+        <h2 class="text-4xl font-semibold tracking-tight text-white">Subscribe to our newsletter</h2>
+        <p class="mt-4 text-lg text-gray-300">Stay ahead of the trend! Get insider updates, fashion tips, and exclusive deals delivered straight to your inbox. Be the first to discover our new arrivals and enjoy members-only perks.</p>
+        <div class="mt-6 flex max-w-md gap-x-4">
+          <label for="email-address" class="sr-only">Email address</label>
+          <input id="email-address" type="email" name="email" required placeholder="Enter your email" autocomplete="email" class="min-w-0 flex-auto rounded-md bg-white/5 px-3.5 py-2 text-base text-white outline-1 -outline-offset-1 outline-white/10 placeholder:text-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-500 sm:text-sm/6" />
+          <button type="submit" class="flex-none rounded-md bg-indigo-500 px-3.5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-indigo-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500">Subscribe</button>
+        </div>
+      </div>
+      <dl class="grid grid-cols-1 gap-x-8 gap-y-10 sm:grid-cols-2 lg:pt-2">
+        <div class="flex flex-col items-start">
+          <div class="rounded-md bg-white/5 p-2 ring-1 ring-white/10">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 text-white">
+              <path d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5m-9-6h.008v.008H12v-.008ZM12 15h.008v.008H12V15Zm0 2.25h.008v.008H12v-.008ZM9.75 15h.008v.008H9.75V15Zm0 2.25h.008v.008H9.75v-.008ZM7.5 15h.008v.008H7.5V15Zm0 2.25h.008v.008H7.5v-.008Zm6.75-4.5h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V15Zm0 2.25h.008v.008h-.008v-.008Zm2.25-4.5h.008v.008H16.5v-.008Zm0 2.25h.008v.008H16.5V15Z" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <dt class="mt-4 text-base font-semibold text-white">Weekly articles</dt>
+          <dd class="mt-2 text-base/7 text-gray-400">Fresh fashion advice, lifestyle tips, and style inspiration every week.</dd>
+        </div>
+        <div class="flex flex-col items-start">
+          <div class="rounded-md bg-white/5 p-2 ring-1 ring-white/10">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 text-white">
+              <path d="M10.05 4.575a1.575 1.575 0 1 0-3.15 0v3m3.15-3v-1.5a1.575 1.575 0 0 1 3.15 0v1.5m-3.15 0 .075 5.925m3.075.75V4.575m0 0a1.575 1.575 0 0 1 3.15 0V15M6.9 7.575a1.575 1.575 0 1 0-3.15 0v8.175a6.75 6.75 0 0 0 6.75 6.75h2.018a5.25 5.25 0 0 0 3.712-1.538l1.732-1.732a5.25 5.25 0 0 0 1.538-3.712l.003-2.024a.668.668 0 0 1 .198-.471 1.575 1.575 0 1 0-2.228-2.228 3.818 3.818 0 0 0-1.12 2.687M6.9 7.575V12m6.27 4.318A4.49 4.49 0 0 1 16.35 15m.002 0h-.002" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <dt class="mt-4 text-base font-semibold text-white">No spam</dt>
+          <dd class="mt-2 text-base/7 text-gray-400">We respect your inbox — only valuable content and offers, never spam.</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+  <div aria-hidden="true" class="absolute top-0 left-1/2 -z-10 -translate-x-1/2 blur-3xl xl:-top-6">
+    <div style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)" class="aspect-1155/678 w-288.75 bg-linear-to-tr from-[#ff80b5] to-[#9089fc] opacity-30"></div>
+  </div>
+</div>
+
+<!--Footer-->
+<footer class="bg-gray-900 text-gray-300 py-1">
+    <div class="mt-5 border-t border-gray-700 pt-6 text-center text-sm text-gray-400">
+      © 2025 MyShop E-commerce online shop. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
